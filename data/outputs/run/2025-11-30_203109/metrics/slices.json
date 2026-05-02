@@ -1,0 +1,83 @@
+{
+  "model_family": "xgb",
+  "group_cols": [
+    "state",
+    "zip_code"
+  ],
+  "topk": 20,
+  "min_count": 30,
+  "slices": [
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83669"
+      },
+      "count": 37,
+      "MAE": 152297.2525337838,
+      "RMSE": 181461.47231695944
+    },
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83607"
+      },
+      "count": 48,
+      "MAE": 119813.21614583333,
+      "RMSE": 185755.89671415207
+    },
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83651"
+      },
+      "count": 35,
+      "MAE": 113433.725,
+      "RMSE": 166206.52075165245
+    },
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83605"
+      },
+      "count": 35,
+      "MAE": 87778.175,
+      "RMSE": 118592.99725036185
+    },
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83686"
+      },
+      "count": 51,
+      "MAE": 87460.99203431372,
+      "RMSE": 116902.00896517758
+    },
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83634"
+      },
+      "count": 40,
+      "MAE": 83051.6484375,
+      "RMSE": 106060.83947168058
+    },
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83687"
+      },
+      "count": 52,
+      "MAE": 77437.79266826923,
+      "RMSE": 105225.45540918745
+    },
+    {
+      "group": {
+        "state": "Idaho",
+        "zip_code": "83709"
+      },
+      "count": 46,
+      "MAE": 17350.830842391304,
+      "RMSE": 20015.61843557331
+    }
+  ]
+}
